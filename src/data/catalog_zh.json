@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "game": "小白兔电商 (Bunny eShop)",
+    "appid": "1111460",
+    "buildid": "20258508",
+    "source": "从本机实测存档字段结构提取并整理的变量与分类索引（未查明的商品 ID 如实标为 商品 #ID）"
+  },
+  "characters": [
+    {"key": "兔牙", "role": "核心女主 · 兔子店长"},
+    {"key": "喵爷", "role": "核心角色 · 猫妖老板"},
+    {"key": "奶糖", "role": "核心女主 · 兔子伙伴"},
+    {"key": "小青", "role": "重要角色 · 蛇妖"},
+    {"key": "土地", "role": "重要角色 · 土地公"},
+    {"key": "熊三", "role": "重要角色 · 物流/搬运"},
+    {"key": "韭菜精", "role": "支线角色"},
+    {"key": "虎子", "role": "支线角色"},
+    {"key": "素贞", "role": "重要角色 · 白蛇"},
+    {"key": "人类女孩", "role": "支线角色"},
+    {"key": "黄牛精", "role": "支线角色"},
+    {"key": "村长", "role": "支线角色"},
+    {"key": "扁蓝", "role": "支线角色"},
+    {"key": "客服", "role": "店铺运营角色"},
+    {"key": "联动", "role": "联动/特殊角色"}
+  ],
+  "sale_index_labels": {
+    "type1": "品类 01 (type1)",
+    "type2": "品类 02 (type2)",
+    "type3": "品类 03 (type3)",
+    "type4": "品类 04 (type4)",
+    "type5": "品类 05 (type5)",
+    "type6": "品类 06 (type6)",
+    "type7": "品类 07 (type7)",
+    "type8": "品类 08 (type8)",
+    "type9": "品类 09 (type9)",
+    "type10": "品类 10 (type10)",
+    "type11": "品类 11 (type11)",
+    "type12": "品类 12 (type12)",
+    "type13": "品类 13 (type13)",
+    "type14": "品类 14 (type14)",
+    "type15": "品类 15 (type15)",
+    "type16": "品类 16 (type16)",
+    "type17": "品类 17 (type17)",
+    "type18": "品类 18 (type18)",
+    "advfree": "免费推广加成 (advfree)",
+    "advpay": "付费推广加成 (advpay)",
+    "basic": "基础销售指数 (basic)"
+  },
+  "dungeon_labels": {
+    "map1": "探索地图 1 (map1)",
+    "map2": "探索地图 2 (map2)",
+    "map3": "探索地图 3 (map3)",
+    "map4": "探索地图 4 (map4)",
+    "map5": "探索地图 5 (map5)"
+  },
+  "known_items": {
+    "1": "基础萝卜 #1",
+    "2": "基础萝卜 #2",
+    "3": "基础萝卜 #3",
+    "4": "基础萝卜 #4"
+  },
+  "reference_features": [
+    {"category": "资金与经营", "name": "资金自由修改 / 一键亿万富翁", "desc": "精确改写 f.money（可选同步 f.money_week_start），绕过界面刷新延迟"},
+    {"category": "资金与经营", "name": "粉丝数与店铺声誉修改", "desc": "改写 f.fans_number、f.fans_variability、f.store_fame"},
+    {"category": "体力与效率", "name": "行动力补满 / 上限扩展", "desc": "改写 f.actionpoint 与 f.actionpoint_max，无需反复休息"},
+    {"category": "店铺成长", "name": "客服 / 研发 / 仓库能力拉满", "desc": "改写 service_ability、research_ability、warehouse_ability 与各级研发进度"},
+    {"category": "店铺成长", "name": "仓库容量扩容 & 客服工单清零", "desc": "改写 warehouse_size、warehouse_level 与 service_number"},
+    {"category": "角色互动", "name": "全 15 名角色好感度与伙伴状态", "desc": "直接编辑 CharacterData 各角色 love、subtask、partner"},
+    {"category": "商品与市场", "name": "203 槽位库存、上架与 18 品类热度", "desc": "直接改写 myitem 列表、sale_index 热度与 dungeon 5 图状态"},
+    {"category": "图鉴与成就", "name": "全局 CG、结局与 70 项游戏内成就", "desc": "独立读写 global.nvlsav，支持已记录 CG/结局与 70 项成就解锁"}
+  ]
+}
